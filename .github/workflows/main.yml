@@ -1,0 +1,23 @@
+name: Main
+
+on:
+  schedule:
+    - cron: "0 4 1,15 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: main
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    permissions:
+      contents: read
+      security-events: write
+    uses: piotr-janczukowicz/common-parent/.github/workflows/reusable-main.yml@e26bcda8d8aa7235afba5eeb71da96345363e038 # v21
+    with:
+      coverage-report: target/site/jacoco/jacoco.xml
+    secrets: inherit
