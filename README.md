@@ -7,6 +7,8 @@ subscribe to (29 events in 29 families), a decoder, and a receiver that checks t
 ![Java 21](https://img.shields.io/badge/Java-21-orange.svg)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Build](https://github.com/piotr-janczukowicz/bitbucket-cloud-webhook/actions/workflows/main.yml/badge.svg)](https://github.com/piotr-janczukowicz/bitbucket-cloud-webhook/actions/workflows/main.yml)
+[![Codacy Coverage](https://app.codacy.com/project/badge/Coverage/797dc51793744c19982d1714b26602e8)](https://app.codacy.com/gh/piotr-janczukowicz/bitbucket-cloud-webhook/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_coverage)
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/797dc51793744c19982d1714b26602e8)](https://app.codacy.com/gh/piotr-janczukowicz/bitbucket-cloud-webhook/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 
 ## Why this library
 
