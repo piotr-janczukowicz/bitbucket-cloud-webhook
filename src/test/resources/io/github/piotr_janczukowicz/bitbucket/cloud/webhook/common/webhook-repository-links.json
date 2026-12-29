@@ -1,0 +1,56 @@
+{
+  "self": {
+    "href": "href",
+    "name": "name"
+  },
+  "html": {
+    "href": "href",
+    "name": "name"
+  },
+  "avatar": {
+    "href": "href",
+    "name": "name"
+  },
+  "pullrequests": {
+    "href": "href",
+    "name": "name"
+  },
+  "commits": {
+    "href": "href",
+    "name": "name"
+  },
+  "forks": {
+    "href": "href",
+    "name": "name"
+  },
+  "watchers": {
+    "href": "href",
+    "name": "name"
+  },
+  "downloads": {
+    "href": "href",
+    "name": "name"
+  },
+  "clone": [
+    {
+      "href": "href",
+      "name": "name"
+    }
+  ],
+  "hooks": {
+    "href": "href",
+    "name": "name"
+  },
+  "branches": {
+    "href": "href",
+    "name": "name"
+  },
+  "source": {
+    "href": "href",
+    "name": "name"
+  },
+  "tags": {
+    "href": "href",
+    "name": "name"
+  }
+}

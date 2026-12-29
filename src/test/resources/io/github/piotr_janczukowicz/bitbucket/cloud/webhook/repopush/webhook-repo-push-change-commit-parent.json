@@ -1,0 +1,12 @@
+{
+  "type": "type",
+  "hash": "hash",
+  "links": {
+    "self": {
+      "href": "href"
+    },
+    "html": {
+      "href": "href"
+    }
+  }
+}

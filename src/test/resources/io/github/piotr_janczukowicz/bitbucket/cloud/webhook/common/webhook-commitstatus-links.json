@@ -1,0 +1,10 @@
+{
+  "self": {
+    "href": "href",
+    "name": "name"
+  },
+  "commit": {
+    "href": "href",
+    "name": "name"
+  }
+}

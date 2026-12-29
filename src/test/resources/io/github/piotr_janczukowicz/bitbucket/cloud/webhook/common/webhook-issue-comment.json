@@ -1,0 +1,172 @@
+{
+  "type": "issue_comment",
+  "id": 3000000000,
+  "created_on": "2026-01-01T00:00:00Z",
+  "updated_on": "2026-01-01T00:00:00Z",
+  "content": {
+    "raw": "raw",
+    "markup": "markdown",
+    "html": "html",
+    "type": "type"
+  },
+  "user": {
+    "type": "app_user",
+    "links": {
+      "avatar": {
+        "href": "href",
+        "name": "name"
+      }
+    },
+    "created_on": "2026-01-01T00:00:00Z",
+    "display_name": "display_name",
+    "uuid": "uuid",
+    "account_id": "account_id",
+    "account_status": "account_status",
+    "kind": "kind"
+  },
+  "deleted": true,
+  "parent": {
+    "type": "commit_comment",
+    "id": 3000000000,
+    "created_on": "2026-01-01T00:00:00Z",
+    "updated_on": "2026-01-01T00:00:00Z",
+    "content": {
+      "raw": "raw",
+      "markup": "markdown",
+      "html": "html",
+      "type": "type"
+    },
+    "user": {
+      "type": "app_user",
+      "links": {
+        "avatar": {
+          "href": "href",
+          "name": "name"
+        }
+      },
+      "created_on": "2026-01-01T00:00:00Z",
+      "display_name": "display_name",
+      "uuid": "uuid",
+      "account_id": "account_id",
+      "account_status": "account_status",
+      "kind": "kind"
+    },
+    "deleted": true,
+    "inline": {
+      "from": 1,
+      "to": 1,
+      "start_from": 1,
+      "start_to": 1,
+      "path": "path"
+    },
+    "links": {
+      "self": {
+        "href": "href",
+        "name": "name"
+      },
+      "html": {
+        "href": "href",
+        "name": "name"
+      },
+      "code": {
+        "href": "href",
+        "name": "name"
+      }
+    },
+    "commit": {
+      "type": "commit",
+      "hash": "0000000",
+      "date": "2026-01-01T00:00:00Z",
+      "author": {
+        "type": "type",
+        "raw": "raw",
+        "user": {
+          "type": "app_user",
+          "links": {
+            "avatar": {
+              "href": "href",
+              "name": "name"
+            }
+          },
+          "created_on": "2026-01-01T00:00:00Z",
+          "display_name": "display_name",
+          "uuid": "uuid",
+          "account_id": "account_id",
+          "account_status": "account_status",
+          "kind": "kind"
+        }
+      },
+      "committer": {
+        "type": "type",
+        "raw": "raw",
+        "user": {
+          "type": "app_user",
+          "links": {
+            "avatar": {
+              "href": "href",
+              "name": "name"
+            }
+          },
+          "created_on": "2026-01-01T00:00:00Z",
+          "display_name": "display_name",
+          "uuid": "uuid",
+          "account_id": "account_id",
+          "account_status": "account_status",
+          "kind": "kind"
+        }
+      },
+      "message": "message",
+      "summary": {
+        "raw": "raw",
+        "markup": "markdown",
+        "html": "html"
+      },
+      "parents": [],
+      "participants": [
+        {
+          "type": "type",
+          "user": {
+            "type": "app_user",
+            "links": {
+              "avatar": {
+                "href": "href",
+                "name": "name"
+              }
+            },
+            "created_on": "2026-01-01T00:00:00Z",
+            "display_name": "display_name",
+            "uuid": "uuid",
+            "account_id": "account_id",
+            "account_status": "account_status",
+            "kind": "kind"
+          },
+          "role": "PARTICIPANT",
+          "approved": true,
+          "state": "approved",
+          "participated_on": "2026-01-01T00:00:00Z"
+        }
+      ]
+    }
+  },
+  "inline": {
+    "from": 1,
+    "to": 1,
+    "start_from": 1,
+    "start_to": 1,
+    "path": "path"
+  },
+  "links": {
+    "self": {
+      "href": "href",
+      "name": "name"
+    },
+    "html": {
+      "href": "href",
+      "name": "name"
+    },
+    "code": {
+      "href": "href",
+      "name": "name"
+    }
+  }
+}

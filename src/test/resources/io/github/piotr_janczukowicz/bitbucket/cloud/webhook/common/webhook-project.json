@@ -1,0 +1,58 @@
+{
+  "type": "type",
+  "links": {
+    "html": {
+      "href": "href",
+      "name": "name"
+    },
+    "avatar": {
+      "href": "href",
+      "name": "name"
+    },
+    "self": {
+      "href": "href",
+      "name": "name"
+    }
+  },
+  "uuid": "uuid",
+  "key": "key",
+  "owner": {
+    "type": "team",
+    "links": {
+      "avatar": {
+        "href": "href",
+        "name": "name"
+      },
+      "self": {
+        "href": "href",
+        "name": "name"
+      },
+      "html": {
+        "href": "href",
+        "name": "name"
+      },
+      "members": {
+        "href": "href",
+        "name": "name"
+      },
+      "projects": {
+        "href": "href",
+        "name": "name"
+      },
+      "repositories": {
+        "href": "href",
+        "name": "name"
+      }
+    },
+    "created_on": "2026-01-01T00:00:00Z",
+    "display_name": "display_name",
+    "uuid": "uuid"
+  },
+  "name": "name",
+  "description": "description",
+  "is_private": true,
+  "created_on": "2026-01-01T00:00:00Z",
+  "updated_on": "2026-01-01T00:00:00Z",
+  "has_publicly_visible_repos": true,
+  "enforced_signed_commits": true
+}

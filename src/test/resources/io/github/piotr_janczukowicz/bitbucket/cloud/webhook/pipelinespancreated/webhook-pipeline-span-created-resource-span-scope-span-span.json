@@ -1,0 +1,35 @@
+{
+  "name": "name",
+  "traceId": "traceId",
+  "spanId": "spanId",
+  "parentSpanId": "parentSpanId",
+  "startTimeUnixNano": "startTimeUnixNano",
+  "endTimeUnixNano": "endTimeUnixNano",
+  "attributes": [
+    {
+      "key": "key",
+      "value": {
+        "stringValue": "stringValue"
+      }
+    }
+  ],
+  "events": [
+    {
+      "timeUnixNano": "timeUnixNano",
+      "name": "name",
+      "attributes": [
+        {
+          "key": "key",
+          "value": {
+            "stringValue": "stringValue"
+          }
+        }
+      ]
+    }
+  ],
+  "kind": 1,
+  "status": {
+    "code": 1
+  },
+  "droppedLinksCount": 1
+}

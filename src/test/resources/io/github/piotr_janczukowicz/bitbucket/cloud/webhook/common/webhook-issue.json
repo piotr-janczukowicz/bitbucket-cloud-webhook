@@ -1,0 +1,29 @@
+{
+  "id": 3000000000,
+  "component": "component",
+  "title": "title",
+  "content": {
+    "raw": "raw",
+    "html": "html",
+    "markup": "markup"
+  },
+  "priority": "trivial",
+  "state": "submitted",
+  "type": "bug",
+  "milestone": {
+    "name": "name"
+  },
+  "version": {
+    "name": "name"
+  },
+  "created_on": "2026-01-01T00:00:00Z",
+  "updated_on": "2026-01-01T00:00:00Z",
+  "links": {
+    "self": {
+      "href": "href"
+    },
+    "html": {
+      "href": "href"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "user",
+  "links": {
+    "avatar": {
+      "href": "href",
+      "name": "name"
+    },
+    "self": {
+      "href": "href",
+      "name": "name"
+    },
+    "html": {
+      "href": "href",
+      "name": "name"
+    },
+    "repositories": {
+      "href": "href",
+      "name": "name"
+    }
+  },
+  "created_on": "2026-01-01T00:00:00Z",
+  "display_name": "display_name",
+  "uuid": "uuid",
+  "account_id": "account_id",
+  "account_status": "account_status",
+  "has_2fa_enabled": true,
+  "nickname": "nickname",
+  "is_staff": true
+}

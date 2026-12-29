@@ -1,0 +1,14 @@
+{
+  "self": {
+    "href": "href"
+  },
+  "commits": {
+    "href": "href"
+  },
+  "html": {
+    "href": "href"
+  },
+  "pullrequest_create": {
+    "href": "href"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "timeUnixNano": "timeUnixNano",
+  "name": "name",
+  "attributes": [
+    {
+      "key": "key",
+      "value": {
+        "stringValue": "stringValue"
+      }
+    }
+  ]
+}

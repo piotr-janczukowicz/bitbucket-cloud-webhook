@@ -1,0 +1,68 @@
+{
+  "hash": "hash",
+  "type": "type",
+  "message": "message",
+  "author": {
+    "type": "type",
+    "raw": "raw",
+    "user": {
+      "type": "app_user",
+      "links": {
+        "avatar": {
+          "href": "href",
+          "name": "name"
+        }
+      },
+      "created_on": "2026-01-01T00:00:00Z",
+      "display_name": "display_name",
+      "uuid": "uuid",
+      "account_id": "account_id",
+      "account_status": "account_status",
+      "kind": "kind"
+    }
+  },
+  "links": {
+    "self": {
+      "href": "href"
+    },
+    "html": {
+      "href": "href"
+    },
+    "diff": {
+      "href": "href"
+    },
+    "approve": {
+      "href": "href"
+    },
+    "comments": {
+      "href": "href"
+    },
+    "statuses": {
+      "href": "href"
+    },
+    "patch": {
+      "href": "href"
+    }
+  },
+  "date": "2026-01-01T00:00:00Z",
+  "summary": {
+    "type": "type",
+    "raw": "raw",
+    "markup": "markup",
+    "html": "html"
+  },
+  "parents": [
+    {
+      "type": "type",
+      "hash": "hash",
+      "links": {
+        "self": {
+          "href": "href"
+        },
+        "html": {
+          "href": "href"
+        }
+      }
+    }
+  ]
+}

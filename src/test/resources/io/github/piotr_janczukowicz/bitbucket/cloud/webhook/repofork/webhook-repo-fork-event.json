@@ -1,0 +1,309 @@
+{
+  "actor": {
+    "type": "app_user",
+    "links": {
+      "avatar": {
+        "href": "href",
+        "name": "name"
+      }
+    },
+    "created_on": "2026-01-01T00:00:00Z",
+    "display_name": "display_name",
+    "uuid": "uuid",
+    "account_id": "account_id",
+    "account_status": "account_status",
+    "kind": "kind"
+  },
+  "repository": {
+    "type": "type",
+    "links": {
+      "self": {
+        "href": "href",
+        "name": "name"
+      },
+      "html": {
+        "href": "href",
+        "name": "name"
+      },
+      "avatar": {
+        "href": "href",
+        "name": "name"
+      },
+      "pullrequests": {
+        "href": "href",
+        "name": "name"
+      },
+      "commits": {
+        "href": "href",
+        "name": "name"
+      },
+      "forks": {
+        "href": "href",
+        "name": "name"
+      },
+      "watchers": {
+        "href": "href",
+        "name": "name"
+      },
+      "downloads": {
+        "href": "href",
+        "name": "name"
+      },
+      "clone": [
+        {
+          "href": "href",
+          "name": "name"
+        }
+      ],
+      "hooks": {
+        "href": "href",
+        "name": "name"
+      },
+      "branches": {
+        "href": "href",
+        "name": "name"
+      },
+      "source": {
+        "href": "href",
+        "name": "name"
+      },
+      "tags": {
+        "href": "href",
+        "name": "name"
+      }
+    },
+    "uuid": "uuid",
+    "full_name": "full_name",
+    "is_private": true,
+    "scm": "git",
+    "owner": {
+      "type": "app_user",
+      "links": {
+        "avatar": {
+          "href": "href",
+          "name": "name"
+        }
+      },
+      "created_on": "2026-01-01T00:00:00Z",
+      "display_name": "display_name",
+      "uuid": "uuid",
+      "account_id": "account_id",
+      "account_status": "account_status",
+      "kind": "kind"
+    },
+    "name": "name",
+    "description": "description",
+    "created_on": "2026-01-01T00:00:00Z",
+    "updated_on": "2026-01-01T00:00:00Z",
+    "size": 3000000000,
+    "language": "language",
+    "has_issues": true,
+    "has_wiki": true,
+    "fork_policy": "allow_forks",
+    "enforced_signed_commits": true,
+    "project": {
+      "type": "type",
+      "links": {
+        "html": {
+          "href": "href",
+          "name": "name"
+        },
+        "avatar": {
+          "href": "href",
+          "name": "name"
+        },
+        "self": {
+          "href": "href",
+          "name": "name"
+        }
+      },
+      "uuid": "uuid",
+      "key": "key",
+      "owner": {
+        "type": "team",
+        "links": {
+          "avatar": {
+            "href": "href",
+            "name": "name"
+          },
+          "self": {
+            "href": "href",
+            "name": "name"
+          },
+          "html": {
+            "href": "href",
+            "name": "name"
+          },
+          "members": {
+            "href": "href",
+            "name": "name"
+          },
+          "projects": {
+            "href": "href",
+            "name": "name"
+          },
+          "repositories": {
+            "href": "href",
+            "name": "name"
+          }
+        },
+        "created_on": "2026-01-01T00:00:00Z",
+        "display_name": "display_name",
+        "uuid": "uuid"
+      },
+      "name": "name",
+      "description": "description",
+      "is_private": true,
+      "created_on": "2026-01-01T00:00:00Z",
+      "updated_on": "2026-01-01T00:00:00Z",
+      "has_publicly_visible_repos": true,
+      "enforced_signed_commits": true
+    }
+  },
+  "fork": {
+    "type": "type",
+    "links": {
+      "self": {
+        "href": "href",
+        "name": "name"
+      },
+      "html": {
+        "href": "href",
+        "name": "name"
+      },
+      "avatar": {
+        "href": "href",
+        "name": "name"
+      },
+      "pullrequests": {
+        "href": "href",
+        "name": "name"
+      },
+      "commits": {
+        "href": "href",
+        "name": "name"
+      },
+      "forks": {
+        "href": "href",
+        "name": "name"
+      },
+      "watchers": {
+        "href": "href",
+        "name": "name"
+      },
+      "downloads": {
+        "href": "href",
+        "name": "name"
+      },
+      "clone": [
+        {
+          "href": "href",
+          "name": "name"
+        }
+      ],
+      "hooks": {
+        "href": "href",
+        "name": "name"
+      },
+      "branches": {
+        "href": "href",
+        "name": "name"
+      },
+      "source": {
+        "href": "href",
+        "name": "name"
+      },
+      "tags": {
+        "href": "href",
+        "name": "name"
+      }
+    },
+    "uuid": "uuid",
+    "full_name": "full_name",
+    "is_private": true,
+    "scm": "git",
+    "owner": {
+      "type": "app_user",
+      "links": {
+        "avatar": {
+          "href": "href",
+          "name": "name"
+        }
+      },
+      "created_on": "2026-01-01T00:00:00Z",
+      "display_name": "display_name",
+      "uuid": "uuid",
+      "account_id": "account_id",
+      "account_status": "account_status",
+      "kind": "kind"
+    },
+    "name": "name",
+    "description": "description",
+    "created_on": "2026-01-01T00:00:00Z",
+    "updated_on": "2026-01-01T00:00:00Z",
+    "size": 3000000000,
+    "language": "language",
+    "has_issues": true,
+    "has_wiki": true,
+    "fork_policy": "allow_forks",
+    "enforced_signed_commits": true,
+    "project": {
+      "type": "type",
+      "links": {
+        "html": {
+          "href": "href",
+          "name": "name"
+        },
+        "avatar": {
+          "href": "href",
+          "name": "name"
+        },
+        "self": {
+          "href": "href",
+          "name": "name"
+        }
+      },
+      "uuid": "uuid",
+      "key": "key",
+      "owner": {
+        "type": "team",
+        "links": {
+          "avatar": {
+            "href": "href",
+            "name": "name"
+          },
+          "self": {
+            "href": "href",
+            "name": "name"
+          },
+          "html": {
+            "href": "href",
+            "name": "name"
+          },
+          "members": {
+            "href": "href",
+            "name": "name"
+          },
+          "projects": {
+            "href": "href",
+            "name": "name"
+          },
+          "repositories": {
+            "href": "href",
+            "name": "name"
+          }
+        },
+        "created_on": "2026-01-01T00:00:00Z",
+        "display_name": "display_name",
+        "uuid": "uuid"
+      },
+      "name": "name",
+      "description": "description",
+      "is_private": true,
+      "created_on": "2026-01-01T00:00:00Z",
+      "updated_on": "2026-01-01T00:00:00Z",
+      "has_publicly_visible_repos": true,
+      "enforced_signed_commits": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "avatar": {
+    "href": "href",
+    "name": "name"
+  },
+  "self": {
+    "href": "href",
+    "name": "name"
+  },
+  "html": {
+    "href": "href",
+    "name": "name"
+  },
+  "repositories": {
+    "href": "href",
+    "name": "name"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "title": {
+    "raw": "raw",
+    "markup": "markdown",
+    "html": "html",
+    "type": "type"
+  },
+  "description": {
+    "raw": "raw",
+    "markup": "markdown",
+    "html": "html",
+    "type": "type"
+  },
+  "reason": {
+    "raw": "raw",
+    "markup": "markdown",
+    "html": "html"
+  }
+}
