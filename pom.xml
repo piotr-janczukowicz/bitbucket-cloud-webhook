@@ -18,7 +18,7 @@
   <url>https://github.com/piotr-janczukowicz/bitbucket-cloud-webhook</url>
 
   <properties>
-    <common-modules.version>12</common-modules.version>
+    <common-modules.version>13</common-modules.version>
     <junit.parallel.enabled>true</junit.parallel.enabled>
     <test.module.args>--add-opens io.github.piotr_janczukowicz.bitbucketcloudwebhook/io.github.piotr_janczukowicz.bitbucket.cloud.webhook=org.junit.platform.commons,ALL-UNNAMED</test.module.args>
   </properties>
