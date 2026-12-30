@@ -1,0 +1,14 @@
+{
+  "hash": "0000000",
+  "type": "type",
+  "links": {
+    "self": {
+      "href": "href",
+      "name": "name"
+    },
+    "html": {
+      "href": "href",
+      "name": "name"
+    }
+  }
+}

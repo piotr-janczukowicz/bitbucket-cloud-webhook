@@ -1,0 +1,46 @@
+{
+  "name": {
+    "new": "new",
+    "old": "old"
+  },
+  "website": {
+    "new": "new",
+    "old": "old"
+  },
+  "language": {
+    "new": "new",
+    "old": "old"
+  },
+  "links": {
+    "new": {
+      "avatar": {
+        "href": "href"
+      },
+      "self": {
+        "href": "href"
+      },
+      "html": {
+        "href": "href"
+      }
+    },
+    "old": {
+      "avatar": {
+        "href": "href"
+      },
+      "self": {
+        "href": "href"
+      },
+      "html": {
+        "href": "href"
+      }
+    }
+  },
+  "description": {
+    "new": "new",
+    "old": "old"
+  },
+  "full_name": {
+    "new": "new",
+    "old": "old"
+  }
+}

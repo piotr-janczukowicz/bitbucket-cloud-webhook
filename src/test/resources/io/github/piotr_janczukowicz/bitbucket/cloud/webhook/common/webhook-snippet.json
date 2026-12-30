@@ -1,0 +1,39 @@
+{
+  "type": "type",
+  "id": 3000000000,
+  "title": "title",
+  "scm": "git",
+  "created_on": "2026-01-01T00:00:00Z",
+  "updated_on": "2026-01-01T00:00:00Z",
+  "owner": {
+    "type": "app_user",
+    "links": {
+      "avatar": {
+        "href": "href",
+        "name": "name"
+      }
+    },
+    "created_on": "2026-01-01T00:00:00Z",
+    "display_name": "display_name",
+    "uuid": "uuid",
+    "account_id": "account_id",
+    "account_status": "account_status",
+    "kind": "kind"
+  },
+  "creator": {
+    "type": "app_user",
+    "links": {
+      "avatar": {
+        "href": "href",
+        "name": "name"
+      }
+    },
+    "created_on": "2026-01-01T00:00:00Z",
+    "display_name": "display_name",
+    "uuid": "uuid",
+    "account_id": "account_id",
+    "account_status": "account_status",
+    "kind": "kind"
+  },
+  "is_private": true
+}

@@ -1,0 +1,243 @@
+{
+  "new": {
+    "type": "type",
+    "name": "name",
+    "target": {
+      "type": "type",
+      "hash": "hash",
+      "author": {
+        "type": "type",
+        "raw": "raw",
+        "user": {
+          "type": "app_user",
+          "links": {
+            "avatar": {
+              "href": "href",
+              "name": "name"
+            }
+          },
+          "created_on": "2026-01-01T00:00:00Z",
+          "display_name": "display_name",
+          "uuid": "uuid",
+          "account_id": "account_id",
+          "account_status": "account_status",
+          "kind": "kind"
+        }
+      },
+      "message": "message",
+      "date": "2026-01-01T00:00:00Z",
+      "parents": [
+        {
+          "type": "type",
+          "hash": "hash",
+          "links": {
+            "self": {
+              "href": "href"
+            },
+            "html": {
+              "href": "href"
+            }
+          }
+        }
+      ],
+      "links": {
+        "self": {
+          "href": "href"
+        },
+        "html": {
+          "href": "href"
+        }
+      },
+      "summary": {
+        "type": "type",
+        "raw": "raw",
+        "markup": "markup",
+        "html": "html"
+      }
+    },
+    "links": {
+      "self": {
+        "href": "href"
+      },
+      "commits": {
+        "href": "href"
+      },
+      "html": {
+        "href": "href"
+      },
+      "pullrequest_create": {
+        "href": "href"
+      }
+    },
+    "merge_strategies": [
+      "merge_strategy"
+    ],
+    "sync_strategies": [
+      "sync_strategy"
+    ],
+    "default_merge_strategy": "default_merge_strategy"
+  },
+  "old": {
+    "type": "type",
+    "name": "name",
+    "target": {
+      "type": "type",
+      "hash": "hash",
+      "author": {
+        "type": "type",
+        "raw": "raw",
+        "user": {
+          "type": "app_user",
+          "links": {
+            "avatar": {
+              "href": "href",
+              "name": "name"
+            }
+          },
+          "created_on": "2026-01-01T00:00:00Z",
+          "display_name": "display_name",
+          "uuid": "uuid",
+          "account_id": "account_id",
+          "account_status": "account_status",
+          "kind": "kind"
+        }
+      },
+      "message": "message",
+      "date": "2026-01-01T00:00:00Z",
+      "parents": [
+        {
+          "type": "type",
+          "hash": "hash",
+          "links": {
+            "self": {
+              "href": "href"
+            },
+            "html": {
+              "href": "href"
+            }
+          }
+        }
+      ],
+      "links": {
+        "self": {
+          "href": "href"
+        },
+        "html": {
+          "href": "href"
+        }
+      },
+      "summary": {
+        "type": "type",
+        "raw": "raw",
+        "markup": "markup",
+        "html": "html"
+      }
+    },
+    "links": {
+      "self": {
+        "href": "href"
+      },
+      "commits": {
+        "href": "href"
+      },
+      "html": {
+        "href": "href"
+      },
+      "pullrequest_create": {
+        "href": "href"
+      }
+    },
+    "merge_strategies": [
+      "merge_strategy"
+    ],
+    "sync_strategies": [
+      "sync_strategy"
+    ],
+    "default_merge_strategy": "default_merge_strategy"
+  },
+  "links": {
+    "html": {
+      "href": "href"
+    },
+    "diff": {
+      "href": "href"
+    },
+    "commits": {
+      "href": "href"
+    }
+  },
+  "created": true,
+  "forced": true,
+  "closed": true,
+  "commits": [
+    {
+      "hash": "hash",
+      "type": "type",
+      "message": "message",
+      "author": {
+        "type": "type",
+        "raw": "raw",
+        "user": {
+          "type": "app_user",
+          "links": {
+            "avatar": {
+              "href": "href",
+              "name": "name"
+            }
+          },
+          "created_on": "2026-01-01T00:00:00Z",
+          "display_name": "display_name",
+          "uuid": "uuid",
+          "account_id": "account_id",
+          "account_status": "account_status",
+          "kind": "kind"
+        }
+      },
+      "links": {
+        "self": {
+          "href": "href"
+        },
+        "html": {
+          "href": "href"
+        },
+        "diff": {
+          "href": "href"
+        },
+        "approve": {
+          "href": "href"
+        },
+        "comments": {
+          "href": "href"
+        },
+        "statuses": {
+          "href": "href"
+        },
+        "patch": {
+          "href": "href"
+        }
+      },
+      "date": "2026-01-01T00:00:00Z",
+      "summary": {
+        "type": "type",
+        "raw": "raw",
+        "markup": "markup",
+        "html": "html"
+      },
+      "parents": [
+        {
+          "type": "type",
+          "hash": "hash",
+          "links": {
+            "self": {
+              "href": "href"
+            },
+            "html": {
+              "href": "href"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "truncated": true
+}

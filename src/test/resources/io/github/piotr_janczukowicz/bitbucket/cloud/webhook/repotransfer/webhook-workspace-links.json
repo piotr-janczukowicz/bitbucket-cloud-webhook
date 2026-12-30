@@ -1,0 +1,34 @@
+{
+  "avatar": {
+    "href": "href",
+    "name": "name"
+  },
+  "html": {
+    "href": "href",
+    "name": "name"
+  },
+  "members": {
+    "href": "href",
+    "name": "name"
+  },
+  "owners": {
+    "href": "href",
+    "name": "name"
+  },
+  "projects": {
+    "href": "href",
+    "name": "name"
+  },
+  "repositories": {
+    "href": "href",
+    "name": "name"
+  },
+  "snippets": {
+    "href": "href",
+    "name": "name"
+  },
+  "self": {
+    "href": "href",
+    "name": "name"
+  }
+}

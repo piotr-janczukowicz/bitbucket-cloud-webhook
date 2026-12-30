@@ -1,0 +1,10 @@
+{
+  "name": "name",
+  "merge_strategies": [
+    "merge_commit"
+  ],
+  "default_merge_strategy": "default_merge_strategy",
+  "sync_strategies": [
+    "sync_strategy"
+  ]
+}

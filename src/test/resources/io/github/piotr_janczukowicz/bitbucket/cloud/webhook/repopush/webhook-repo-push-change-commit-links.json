@@ -1,0 +1,23 @@
+{
+  "self": {
+    "href": "href"
+  },
+  "html": {
+    "href": "href"
+  },
+  "diff": {
+    "href": "href"
+  },
+  "approve": {
+    "href": "href"
+  },
+  "comments": {
+    "href": "href"
+  },
+  "statuses": {
+    "href": "href"
+  },
+  "patch": {
+    "href": "href"
+  }
+}

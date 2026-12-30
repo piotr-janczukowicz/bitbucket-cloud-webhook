@@ -1,0 +1,21 @@
+{
+  "type": "type",
+  "links": {
+    "self": {
+      "href": "href",
+      "name": "name"
+    },
+    "commit": {
+      "href": "href",
+      "name": "name"
+    }
+  },
+  "key": "key",
+  "refname": "refname",
+  "url": "url",
+  "state": "FAILED",
+  "name": "name",
+  "description": "description",
+  "created_on": "2026-01-01T00:00:00Z",
+  "updated_on": "2026-01-01T00:00:00Z"
+}

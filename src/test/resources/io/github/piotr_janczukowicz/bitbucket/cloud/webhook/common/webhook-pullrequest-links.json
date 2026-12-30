@@ -1,0 +1,54 @@
+{
+  "self": {
+    "href": "href",
+    "name": "name"
+  },
+  "html": {
+    "href": "href",
+    "name": "name"
+  },
+  "commits": {
+    "href": "href",
+    "name": "name"
+  },
+  "approve": {
+    "href": "href",
+    "name": "name"
+  },
+  "diff": {
+    "href": "href",
+    "name": "name"
+  },
+  "diffstat": {
+    "href": "href",
+    "name": "name"
+  },
+  "comments": {
+    "href": "href",
+    "name": "name"
+  },
+  "activity": {
+    "href": "href",
+    "name": "name"
+  },
+  "merge": {
+    "href": "href",
+    "name": "name"
+  },
+  "decline": {
+    "href": "href",
+    "name": "name"
+  },
+  "mergeability_checks": {
+    "href": "href",
+    "name": "name"
+  },
+  "request-changes": {
+    "href": "href",
+    "name": "name"
+  },
+  "statuses": {
+    "href": "href",
+    "name": "name"
+  }
+}
